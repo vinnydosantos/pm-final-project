@@ -1,11 +1,11 @@
 # Strategic Discovery Map (Module 1)
 
-> **Module 1 · Lab 1.** Repo file `01-product-thinking/strategic-map.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 1 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It's the discovery groundwork behind your `problem-hook.md`.
-
 ## Responses
-- **A feature from the map you could not defend as a priority for a 12-week roadmap:** _(not filled in)_
-- **A feature that looks "correct" but has zero strategic weight:** _(not filled in)_
-- **V3 compared with your Step 1 baseline: what changed, and was it your PM knowledge that forced it to be useful?:** _(not filled in)_
-- **Key takeaway: how does this show the PM thinks while the AI executes?:** _(not filled in)_
+- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** Weekly drinking patterns. I can explain what the chart would show, but I don’t know what decision users would make after seeing it. Without evidence that reviewing past weeks helps them drink more consistently, I can’t justify prioritizing it on our 12-week roadmap.
+- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** Quiet hours for reminders. It sounds like a standard setting, but I have no evidence that anyone asked for it or that it would help retain paying users.
+- **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** My Step 1 baseline was a feature inventory. V3 became a discovery map. The clearest example is reminders. Step 1 suggested scheduling them. V3 used JTBD to ask whether busy adults forget to drink or remember at a moment when they can’t act. That distinction changes what I’d build. Effort versus impact helped me prioritize a user-chosen reminder before calendar integration. The retention lens also surfaced a business tension the baseline missed: if the app builds a lasting habit, users may need it less.
+
+V3 is objectively better for planning a discovery sprint. It identifies assumptions to test and decisions the research should inform. Its impact rankings are still hypotheses. The AI didn’t get smarter between prompts. My added PM knowledge changed what I asked it to produce, turning a plausible feature list into a set of product decisions I could investigate.
+- **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** The same AI produced both maps. What changed was my judgment about the question worth asking. In V1, I asked for features and got a plausible list. In V3, I framed a decision: would a reminder help someone who forgets to drink, or would it reach them when they already remember but can’t act?
+
+I own the question, the tradeoffs, and the decision. AI helps me explore the options quickly. It can draft a ranking and surface assumptions. I still need evidence from users to decide whether reminders deserve a place on the roadmap.
