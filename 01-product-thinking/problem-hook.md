@@ -1,21 +1,17 @@
 # Problem Hook & Value Proposition (Module 1)
 
-> **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 2 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Lab 1 discovery map lands in `strategic-map.md`.)
-> If we do nothing for 12 months, the company will…
-> The user is currently forced to…
-> We must solve [business risk] by addressing [user pain]…
-> For **[who]**, we will **[value]** because **[urgent why]**.
-
 ## Responses
-- **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_
-- **Strategic crisis: if the company does nothing for 12 months, what happens to its market position?:** _(not filled in)_
-- **Moment of misery: what is the user doing outside the product because it is not serving them?:** _(not filled in)_
-- **Problem hook: the business risk and user pain in one urgent sentence:** _(not filled in)_
-- **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _(not filled in)_
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** StreamLine Spotlight
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If StreamLine stays on its current path for 12 months, it risks becoming the place viewers go only after they’ve decided what to watch. Smaller curated services could become their first stop when they want to discover a film. As more viewing decisions happen elsewhere, StreamLine’s 15,000-plus-title library gives subscribers less reason to return or renew, putting its market position under pressure even as its catalog grows.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** On movie night, a viewer spots an unfamiliar film on StreamLine but can’t tell whether it’s worth two hours of their evening. They put down the remote, pick up their phone, and Google the title for a review they trust. Now they’re spending the time they set aside to watch a film deciding whether to press play.
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** Every time a viewer puts down the remote to Google whether a film is worth watching, StreamLine risks losing tonight’s viewing and, eventually, the subscription.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** StreamLine Spotlight helps viewers choose an unfamiliar film with confidence by pairing a curated selection with a trusted human perspective on why each pick is worth their evening. With engagement flat and churn rising, StreamLine needs to earn that decision now, before viewers make a curated competitor their first stop on movie night.
 
 ## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** High-stakes enough to justify testing Spotlight. Looking up a review is a minor inconvenience. The strategic threat is that viewers may start movie night on a curated competitor, watch there, and eventually question why they pay for StreamLine. With engagement flat and churn rising, that risk warrants investment in discovery and a pilot. A broader launch depends on evidence that better curation brings viewers back.
+- **Is the moment of misery a systemic problem or just an edge case?:** It’s a plausible symptom of a systemic discovery problem. The brief shows curated competitors gaining ground with viewers who care about discovery. It leaves open how often viewers turn to Google and whether that interrupts viewing.
+
+The deciding question is what happens next. If viewers routinely leave to find a recommendation and end up watching elsewhere, that’s a systemic failure for this segment. If they occasionally check a review and return to press play, the Google lookup is a minor inconvenience.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** It addresses the obstacle if Spotlight explains why a film is worth the viewer’s evening. A curated list alone still leaves them asking, “Why this one?” A named curator’s note about the film’s mood, pacing, and appeal gives them a reason to press play or move on. Whether viewers trust that guidance enough to skip the Google search is the assumption to test.
+
+Refined value proposition: Spotlight pairs each film pick with a curator’s short take so viewers can decide, right inside StreamLine, “Is this the movie I want tonight?”
