@@ -1,16 +1,34 @@
 # AI Synthesis, Product Health & Insights Summary (Module 2)
 
-> **Module 2 · Lab 1.** Repo file `02-discovery/ai-synthesis.md`, part of your submission.
-> Do the lab in the **Module 2 · Lab 1 Guide** (linked from the Module 2 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It is supporting work for your `competitive-and-journey.md`, which builds on it.
-
 ## Responses
-- **Moment of misery / red flag #1:** _(not filled in)_
-- **Moment of misery / red flag #2:** _(not filled in)_
-- **Moment of misery / red flag #3:** _(not filled in)_
-- **Product Health & Insights Summary (the AI's output):** _(not filled in)_
-- **Did the AI catch the moment of misery you found in Step 1?:** _(not filled in)_
-- **Did it smooth over a critical frustration into a generic bullet point?:** _(not filled in)_
-- **Did the AI suggest features or a roadmap despite the constraints?:** _(not filled in)_
-- **Logic leak / hallucination #1:** _(not filled in)_
-- **Logic leak / hallucination #2:** _(not filled in)_
+- **Moment of misery / red flag #1 (e.g., “user gave up after 3 tries”):** Priya, a 14-year StreamLine viewer, spent about 20 minutes scrolling, closed the app without watching anything, and went back to a DVD. (UXR-01)
+- **Moment of misery / red flag #2:** Tom canceled StreamLine because more titles meant less enjoyable evenings. A competitor now emails him two hand-picked films a week, and he watches both. (UXR-04)
+- **Moment of misery / red flag #3:** Ken saved a film on his phone during his train ride home. When he opened StreamLine on his TV, the film was missing from My List, and he never found it again. (UXR-06, BUG-1058)
+- **Product Health & Insights Summary (the AI's output):** StreamLine Spotlight | Product Health & Insights Summary
+Executive summary
+StreamLine loses viewing sessions both when viewers struggle to choose a film and when technical failures interrupt a choice they have already made. Cross-device watchlist sync is the clearest reliability issue, with 340+ support tickets this quarter and one viewer who never found the film he had saved. The strongest competitive signal comes from a former subscriber who now watches both films a rival hand-picks each week, though the sample leaves open how often discovery problems lead to cancellation.
+Thematic synthesis
+Severity follows the bug reports where available. For research-only findings, it reflects the consequences viewers described.
+Discovery and curation
+Discovery friction can be easy to miss in viewing data. One viewer closes StreamLine empty-handed, while another presses play on a familiar show because choosing something new feels like work.
+- High — Choice overload. Priya, a 14-year viewer, scrolled for about 20 minutes, closed the app, and went back to a DVD. Aisha repeatedly watches the same four comfort shows. Three of six participants in the older focus group said the number of choices made them anxious. (UXR-01, 03, 12)
+- High — Repetitive recommendations and weak trust. After Marcus watched one action film, StreamLine recommended three more sequels. Sam trusts a friend’s judgment more than the algorithm’s. Tom described the competitive stakes in his own case. He canceled after StreamLine came to feel like a “warehouse” and now watches both films in a competitor’s weekly selection. (UXR-02, 04, 10 · BUG-1091)
+- Medium — Search misses the viewer’s intent. Lucia searched for “slow quiet French drama” and got a Fast & Furious film. Beth wanted something for a “quiet Sunday.” Both could describe the experience they wanted, but neither had an exact title in mind. (UXR-07, 09 · BUG-1080)
+Cross-device continuity
+Switching devices can undo a decision the viewer has already made, whether that decision was to save a film or finish it later.
+- Critical — A saved film disappears before movie night. Ken added a film to My List on his phone during his train ride home. It was missing when he opened StreamLine on his TV, and he never found it again. Watchlist sync generated 340+ support tickets this quarter. (UXR-06 · BUG-1058)
+- High — Lost progress turns a pause into an unfinished film. Nadia paused a documentary 40 minutes in on her tablet. It restarted at zero on her TV, and she never finished it. The bug report identifies lost playback position as a leading source of “couldn’t finish” complaints. (UXR-11 · BUG-1061)
+TV performance and playback controls
+TV issues affect the experience from opening the app through playback. The clearest account of a viewer switching services mid-session in this sample followed a playback failure.
+- High — Buffering ends a viewing session. Raj waited a full minute, was sent back to the home screen, and opened YouTube. A matching failure reproduced in 7 of 10 attempts on affected Samsung Tizen TVs from 2021 onward. (UXR-08 · BUG-1042)
+- Medium — Slow startup and unwanted audio interrupt browsing. Older TVs average 11 seconds to open the app. Separately, autoplay trailers ignore the previous volume setting and cannot be disabled. Dana reported five loud interruptions in one session and said she had muted her entire TV. (UXR-05 · BUG-1077, 1110)
+Minor Technical Debt — Low. Subtitles intermittently drift on films longer than 90 minutes, cover art can fail to load on slow connections, and finished titles can remain in Continue Watching for up to 48 hours. (BUG-1099, 1104, 1121)
+- **Did the AI catch the specific moment of misery / pain point you found in Step 1?:** Yes. The AI captured all three moments I flagged in Step 1.
+- Priya (UXR-01) spent about 20 minutes scrolling, closed StreamLine without watching anything, and went back to a DVD.
+- Tom (UXR-04) canceled StreamLine after it came to feel like a “warehouse.” A competitor now emails him two hand-picked films a week, and he watches both.
+- Ken (UXR-06) saved a film on his phone during his commute, found it missing on his TV at home, and never found it again.
+Where I’d refine the synthesis: The AI grouped Tom under “repetitive recommendations and weak trust.” Tom’s own account was more specific: as the catalog grew, he enjoyed his evenings less. Watching both of a competitor’s weekly picks shows what replaced StreamLine in his routine. His account leaves open whether repetitive recommendations played a role in his cancellation.
+- **Did it smooth over a critical frustration into a generic bullet point?:** Yes. The AI grouped Tom’s experience under “repetitive recommendations and weak trust.” It preserved the facts, but the heading buried his frustration: “Volume went up, quality of my evenings went down.” He canceled and now watches both films a competitor hand-picks each week. The strategic loss is that someone else now helps him decide what’s worth his evening.
+- **Did the AI try to suggest features or a roadmap despite the constraints?:** No. The AI stayed within the constraints. It described missing mood-based browsing and the inability to disable autoplay as reported pain points. The severity labels conveyed impact without proposing features, assigning timelines, or sequencing work.
+- **Logic leak / hallucination #1 (e.g., “AI suggested a new search bar feature, roadmap leak”):** Logic leak #1 — Unsupported causal link. By grouping Tom’s cancellation under “repetitive recommendations and weak trust,” the AI implied that algorithmic recommendations drove him away. Tom said the growing catalog made his evenings less enjoyable and that he now watches a competitor’s hand-picked films. The complaint about repetitive sequels came from Marcus. (UXR-02, UXR-04)
+- **Logic leak / hallucination #2:** Logic leak #2 — Unsupported email frequency. The initial summary called the competitor’s selection “twice-weekly.” Tom said he receives two hand-picked films per week and watches both. That establishes how many films he watches, but leaves the email frequency unknown. (UXR-04)
