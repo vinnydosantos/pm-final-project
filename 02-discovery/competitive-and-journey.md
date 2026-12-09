@@ -1,15 +1,24 @@
 # Competitive Analysis & Journey Map (Module 2)
 
-> **Module 2 · Lab 2, ★ Deliverable 2.** Repo file `02-discovery/competitive-and-journey.md`, part of your submission.
-> Do the lab in the **Module 2 · Lab 2 Guide** (linked from the Module 2 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Competitive Analysis & Journey Map** slide of your Module 6 final deck. Builds on your `ai-synthesis.md` and your Module 1 `problem-hook.md`.
-
 ## Responses
-- **Role: who are you solving for?:** _(not filled in)_
-- **Goal: what is this user ultimately trying to achieve?:** _(not filled in)_
-- **Friction: the main barrier (moment of misery) stopping them:** _(not filled in)_
-- **External tools the user is forced to use:** _(not filled in)_
-- **The process: the 3 to 5 manual steps they take:** _(not filled in)_
-- **Core frustration: where the process feels most "broken":** _(not filled in)_
-- **The evidence: a quote or behavior from the research:** _(not filled in)_
-- **Your journey map: a shareable link or the map file you committed:** _(not filled in)_
+- **Role, who are you solving for? (the specific user segment or profile):** Lapsed StreamLine subscribers like Tom who now rely on a competing service’s hand-picked recommendations to choose what to watch on movie night. (UXR-04)
+- **Goal, what is this user ultimately trying to achieve?:** Spend his evening watching a film he feels good about choosing, with less time and effort spent deciding what to watch.
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** StreamLine felt like a “warehouse” to Tom. As the catalog grew, choosing a film worth his evening became harder. He canceled and now watches both films a competitor hand-picks each week. (UXR-04)
+- **External tools, the outside platforms or tools the user is forced to use:** **Email.** Tom uses a competing streaming service’s emailed recommendations to choose what to watch. He watches both films it hand-picks each week. (UXR-04)
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** 1. Tom checks his email for the competitor’s film recommendations.
+2. He uses the two hand-picked titles as his shortlist for the week.
+3. He watches both films during the week. (UXR-04)
+- **Core frustration, the exact moment the process feels most “broken”:** The process breaks when Tom opens StreamLine for movie night and still has to decide which of 15,000 titles is worth his evening. In his words, “Volume went up, quality of my evenings went down.” (UXR-04)
+- **The evidence, a specific quote or behavior from the research that proves this:** “I cancelled last year. It became a warehouse. Volume went up, quality of my evenings went down. A competitor emails me two hand-picked films a week and I watch both.” — Tom, lapsed subscriber (UXR-04)
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** <!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StreamLine Spotlight · Choosing tonight’s film</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eae8df;color:#183931;font:16px/1.45 system-ui,sans-serif}main{max-width:1050px;margin:32px auto;background:#fcfaf4;padding:40px 5%}header{border-bottom:1px solid #9aaea0;padding-bottom:14px}.kicker{font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:#365f52}h1{font:normal clamp(2.2rem,5vw,4rem)/1.1 Georgia,serif;margin:12px 0}p{margin:8px 0}.note{color:#53645c;font-size:.9rem}ol{counter-reset:stage;list-style:none;padding:0;margin:24px 0}ol li{position:relative;padding:0 0 20px 55px;counter-increment:stage}ol li:before{content:counter(stage);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:#285744;color:white;display:grid;place-items:center;font-weight:bold}ol li:not(:last-child):after{content:"";position:absolute;left:16px;top:36px;bottom:3px;border-left:2px solid #b8cabc}h2,h3{margin:0}h3{font-size:1.25rem}.details{display:flex;flex-wrap:wrap;gap:4px 24px;color:#43584e;font-size:.9rem}.details b{color:#244638}footer{background:#183d35;color:white;padding:20px 25px}footer h2{font:normal 1.5rem Georgia,serif}ul{margin:10px 0 0;padding-left:20px}li::marker{color:#9fc4aa}@media(max-width:650px){main{margin:0;padding:24px 18px}.details{display:grid}ol li{padding-left:45px}}@page{size:A4;margin:13mm}@media print{body,main{background:white;margin:0;padding:0}main{max-width:none}body{font-size:12pt}h1{font-size:32pt}li,footer{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style></head><body><main><header><div class="kicker">StreamLine Spotlight · Future-state journey</div><h1>Choosing tonight’s film</h1><p>Tom left StreamLine and now watches both films a competitor hand-picks each week. <strong>UXR-04</strong></p><p class="note">This proposed journey assumes Tom can preview Spotlight before renewing. Whether restoration details influence his choice remains untested.</p></header>
+<ol aria-label="Four stages of Tom’s journey">
+<li><h3>Preview</h3><p>Open Spotlight’s free preview → see what’s changed before renewing.</p><div class="details"><span><b>Internal state</b> · “Has StreamLine changed?”</span><span><b>Pain addressed</b> · Uncertainty about returning.</span></div></li>
+<li><h3>Shortlist</h3><p>Scan two curator picks → narrow tonight’s choice immediately.</p><div class="details"><span><b>Internal state</b> · “Two films. I can choose.”</span><span><b>Pain addressed</b> · Too many titles to weigh.</span></div></li>
+<li><h3>Decide</h3><p>Read why the curator chose this restoration → judge whether it fits tonight’s mood.</p><div class="details"><span><b>Internal state</b> · “That sounds like my kind of film.”</span><span><b>Pain addressed</b> · Unclear fit for tonight.</span></div></li>
+<li><h3>Watch</h3><p>Renew and press play from the pick → start the chosen film directly.</p><div class="details"><span><b>Internal state</b> · “That’s tonight sorted.”</span><span><b>Pain addressed</b> · Finding the film again.</span></div></li>
+</ol><footer><h2>Three potential advantages over the email workaround</h2><ul><li>Preview the actual picks before renewing.</li><li>See why this particular restoration merits an evening.</li><li>Go directly from a curator’s note to the film.</li></ul></footer></main></body></html>
